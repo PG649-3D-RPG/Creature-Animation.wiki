@@ -6,19 +6,19 @@
 
 ### Anwesenheit:
 #### Creature Generator
-* - [ ] Jona
-* - [ ] Kay
-* - [ ] Leonard
-* - [ ] Markus
-* - [ ] Mathieu
-* - [ ] Thomas
-* - [ ] Tom
+* - [x] Jona
+* - [x] Kay
+* - [x] Leonard
+* - [x] Markus
+* - [x] Mathieu
+* - [x] Thomas
+* - [x] Tom
 #### Creature Animator
-* - [ ] Carsten
-* - [ ] Jan
-* - [ ] Jannik
-* - [ ] Niklas
-* - [ ] Nils
+* - [x] Carsten
+* - [x] Jan
+* - [x] Jannik
+* - [x] Niklas
+* - [x] Nils
 
 
 ### Besprechung von den letzten Themen
