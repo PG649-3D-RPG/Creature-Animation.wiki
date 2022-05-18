@@ -2,6 +2,7 @@
 
 ## Treffen 11.05.2022
 <details>
+<summary> Protokoll </summary>
 ### Anwesenheit:
 * Carsten
 * Jan 
@@ -54,10 +55,9 @@
         * Dynamische Strukturen für Arme / Beine / etc.
 </details>
 
-
-# Protokoll Computer Animation
-
 ## Treffen 18.05.2022
+<details>
+<summary> Protokoll </summary>
 
 ### Anwesenheit:
 #### Creature Animator
@@ -105,3 +105,4 @@
 * LiDo angucken & ausprobieren
 ### Langfristig
 * Kombination verschiedener Skills
+</details>
