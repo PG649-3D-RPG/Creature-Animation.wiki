@@ -52,3 +52,56 @@
 * Struktur einer Creature
     * Wie die Walker Klasse / das Walker GameObject nur generalisierter
         * Dynamische Strukturen für Arme / Beine / etc.
+
+
+
+# Protokoll Computer Animation
+
+## Treffen 18.05.2022
+
+### Anwesenheit:
+#### Creature Animator
+* - [ ] Carsten
+* - [ ] Jan
+* - [ ] Jannik
+* - [ ] Niklas
+* - [ ] Nils
+
+
+### Besprechung von den letzten Themen
+#### Platzhalter-Überschrift
+* ML-Agents Walker ohne Fall Constraint
+    * Back Heavy, Bewegung auf dem Rücken funktioniert
+* LiDo Training
+    * ML-Agents Checkpoints
+* Observations
+    * Was muss alles in eine Observation
+    * Weitere Sensoren außer Vektoren
+* Reusable Skills Paper
+    * Imitation Learning nicht möglich, fehlende Bewegungsdaten
+    * Low Level Skills mit klassischen Methoden lernen
+    * High Level Ideen evtl. aus Paper übernehmen -> Transitions zwischen verschiedenen Skills, Kombination von Skills um eine Aufgabe zu lösen
+
+
+## Neue Fragen 
+### Intern
+* Skills -> verschiedene Skills für einen Agenten lernen und kombinieren
+### Extern - Besprechung mit anderer Gruppe
+* Wichtig: Wie sieht es mit einer Beispiel Creature aus?
+    * Tag / Name System -> Bestandteile müssen identifizierbar sein
+    * Masse an bestimmten Stellen
+    * Sind Achsen bereits eingeschränkt
+* Wie sieht das Spiel aus?
+    * Schaden System ggf.
+    * Grundsätzliche Features, die wichtig für das Training sind
+
+## Aufgaben bis nächste Woche
+### Kurzfristig
+#### (Bis nächste Woche | 2 Wochen | 1 Monat)
+* Unity Projekt Setup
+    * Verschiedene Scenes mit Trainingsumgebungen für verschiedene Skills anfangen
+* Unity Sensoren angucken & Fähigkeiten analysieren
+* Interessante Skills überlegen
+* LiDo angucken & ausprobieren
+### Langfristig
+* Kombination verschiedener Skills
