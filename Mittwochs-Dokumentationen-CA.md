@@ -70,7 +70,6 @@
 
 
 ### Besprechung von den letzten Themen
-#### Platzhalter-Überschrift
 * ML-Agents Walker ohne Fall Constraint
     * Back Heavy, Bewegung auf dem Rücken funktioniert
 * LiDo Training
