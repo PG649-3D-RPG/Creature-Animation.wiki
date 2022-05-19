@@ -1,8 +1,10 @@
-###Skills
+### Skills
+
 * Laufen / Bewegung, ggf. später Springen
   * Hindernisse
   * Verschiedene Laufrichtungen 
 * Angreifen / Schlagen
 
-#Weitere Ideen
+# Weitere Ideen
+
 * Wechsel auf diskrete Actions -> Joint Winkelgeschwindigkeiten auf Steps einschränken
