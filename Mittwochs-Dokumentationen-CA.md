@@ -110,4 +110,4 @@
 
 ## Treffen 25.05.2022
 
-Da das Donnerstagstreffen in dieser Woche ausgefallen ist aufgrund eines Feiertags, wurde sich einstimmig dafür entschieden diesen Termin ebenfalls ausfallen zu lassen.
+Donnerstagstreffen in dieser Woche Feiertag, daher fällt dieser Termin auch aus.
