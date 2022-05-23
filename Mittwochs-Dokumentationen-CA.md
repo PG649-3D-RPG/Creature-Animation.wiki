@@ -106,3 +106,8 @@
 ### Langfristig
 * Kombination verschiedener Skills
 </details>
+
+
+## Treffen 25.05.2022
+
+Da das Donnerstagstreffen in dieser Woche ausgefallen ist aufgrund eines Feiertags, wurde sich einstimmig dafür entschieden diesen Termin ebenfalls ausfallen zu lassen.
