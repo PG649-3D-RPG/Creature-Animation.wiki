@@ -110,4 +110,3 @@
 
 ## Treffen 25.05.2022
 
-Donnerstagstreffen in dieser Woche Feiertag, daher fällt dieser Termin auch aus.
