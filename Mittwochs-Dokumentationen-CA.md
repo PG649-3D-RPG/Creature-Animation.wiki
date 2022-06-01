@@ -108,5 +108,65 @@
 </details>
 
 
-## Treffen 25.05.2022
+## Treffen 01.06.2022
+<details>
+<summary> Protokoll </summary>
+# Protokoll
 
+## Treffen 01.06.2022
+
+### Anwesenheit:
+
+#### Creature Animator
+* - [x] Carsten
+* - [x] Jan
+* - [x] Jannik
+* - [x] Niklas
+* - [x] Nils
+
+### Organisatorisches
+
+
+### Besprechung von den letzten Themen
+#### Bewegung
+* Prozedural generierter Boden
+* Hindernisse werden gespawned
+* Dynamisch bewegtes Target
+#### Angriff
+* 2 Stufen
+    * Basic
+    * Advanced
+        * Ziel bewegt sich im Kreis um Walker, damit Walker nicht laufen lernen muss
+        * Wichtig: Inverse Berechnung der local coordinates
+        * Nächste Ziele
+            * Mit Force als Reward Trainieren
+            * Ray Sensoren
+#### Weitere Rechenressourcen
+* Walker Resultate nutzen um Effizienz / Rechenaufwand zu zeigen
+    * Multi Diskret für Effizienz
+
+## Neue Fragen 
+### Intern
+* Beim Bewegungs Training weitere Observations über die Joint States hinaus?
+* Features verschiedener Sensoren (z.B. Raycast)
+* Variable Gegneranzahlen
+### Extern - Besprechung mit anderer Gruppe
+* Test Creature funktioniert so noch nicht richtig
+    * hängt in der Luft
+    * -> ggf. manuell bauen statt generieren
+    * etwas Walker mäßiger
+    * Füße fehlen
+    * Arme und Beine ein Stück?
+
+## Aufgaben bis nächste Woche
+### Kurzfristig
+#### (Bis nächste Woche | 2 Wochen | 1 Monat)
+* Bewegungsarena reparieren
+* Training effizienter gestalten (testen)
+    * Multi Diskret
+    * PyTorch für LiDo
+### Langfristig
+* Kombination verschiedener Skills
+
+# Wichtig: Aufgabenverteilung am 02.06 nach Jour Fix
+</details>
