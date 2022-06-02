@@ -171,5 +171,4 @@
 * Kombination verschiedener Skills : Carsten, Jannik
     * Barracuda
 
-# Wichtig: Aufgabenverteilung am 02.06 nach Jour Fix
 </details>
