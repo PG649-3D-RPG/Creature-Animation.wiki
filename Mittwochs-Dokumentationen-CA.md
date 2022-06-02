@@ -161,12 +161,15 @@
 ## Aufgaben bis nächste Woche
 ### Kurzfristig
 #### (Bis nächste Woche | 2 Wochen | 1 Monat)
-* Bewegungsarena reparieren
-* Training effizienter gestalten (testen)
+* Bewegungsarena reparieren : Nils
+* Training effizienter gestalten (testen) : Niklas
     * Multi Diskret
     * PyTorch für LiDo
+* Schnittstelle mit Generation Gruppe besprechen und dokumentieren : Jan
+
 ### Langfristig
-* Kombination verschiedener Skills
+* Kombination verschiedener Skills : Carsten, Jannik
+    * Barracuda
 
 # Wichtig: Aufgabenverteilung am 02.06 nach Jour Fix
 </details>
