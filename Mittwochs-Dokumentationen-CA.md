@@ -173,7 +173,7 @@
 
 </details>
 
-##Treffen 08.06.2022
+## Treffen 08.06.2022
 <details>
 <summary>Protokoll</summary>
 
