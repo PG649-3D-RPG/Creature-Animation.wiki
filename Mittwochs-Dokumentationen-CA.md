@@ -172,3 +172,67 @@
     * Barracuda
 
 </details>
+
+##Treffen 08.06.2022
+<details>
+<summary>Protokoll</summary>
+
+## Treffen 08.06.2022
+
+### Anwesenheit:
+#### Creature Animator
+* - [x] Carsten
+* - [ ] Jan
+* - [x] Jannik
+* - [x] Niklas
+* - [x] Nils
+
+### Organisatorisches
+* Platzhalter-Stichpunkt
+
+### Besprechung von den letzten Themen
+#### Effizienteres Training
+* Multi Diskret
+    * problematisch, hohe Genauigkeit bei kontinuierlicher Ansteuerung
+    * mindestens ca. 3 Nachkommastellen -> sehr viele diskrete Aktionen
+    * Interval zum Ansteuern zwischen -1 und 1 
+    * mit 21 diskreten Aktionen Reward 2.5, kontinuierlich ca. 3400
+    * Schritte brauchen länger als bei kontinuierlichen Aktionen, weniger Schritte nötig
+
+#### Bewegungsarena
+* immer noch minimale Bugs mit den Collidern, sollten aber erstmal egal sein
+* Für Effizienz Schatten etc. deaktivieren
+
+#### (Schnittstelle) Creature Generation
+*
+
+#### Skills Kombinieren
+* Timings sind falsch
+    * Academy Steps
+    * -> Netzwerke funktionieren nicht richtig
+* Importieren und generelles ansprechen von Netzwerk unproblematisch
+* Interpolieren sollte kein Problem sein
+
+## Neue Fragen 
+### Intern
+* 
+### Extern - Besprechung mit anderer Gruppe
+* Neue Creature 
+    * viel besser, damit können wir arbeiten
+    * Orientation Cube vor den Füßen?
+
+## Aufgaben bis nächste Woche
+### Kurzfristig
+#### (Bis nächste Woche | 2 Wochen | 1 Monat)
+* Joint Controller & Agent Integration für eigene Creatures im Rahmen der Movement Gruppe (Nils, Carsten, Jan)
+    * Controller
+    * Sensoren
+* NeroRL anpassen (Niklas, Jannik)
+    * kontinuierliche Aktionen
+    * (Mehrere Umgebungen)
+    * Schnittstelle für eigene Umgebungen
+* Ziel bis Ende Juni: Movement trainieren mit eigenen Creatures & NeroRL
+### Langfristig
+* Skills kombinieren
+    * erstmal etwas ausgesetzt bis der Rest läuft
+</details>
