@@ -113,8 +113,6 @@
 <summary> Protokoll </summary>
 # Protokoll
 
-## Treffen 01.06.2022
-
 ### Anwesenheit:
 
 #### Creature Animator
@@ -177,8 +175,6 @@
 <details>
 <summary>Protokoll</summary>
 
-## Treffen 08.06.2022
-
 ### Anwesenheit:
 #### Creature Animator
 * - [x] Carsten
@@ -188,7 +184,6 @@
 * - [x] Nils
 
 ### Organisatorisches
-* Platzhalter-Stichpunkt
 
 ### Besprechung von den letzten Themen
 #### Effizienteres Training
